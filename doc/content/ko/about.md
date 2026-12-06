@@ -60,6 +60,8 @@ comments: false
 
 ## Apache Ambari
 
+- [AMBARI-26693](https://issues.apache.org/jira/browse/AMBARI-26693): Do not resend unchanged configs to agents
+- [AMBARI-26692](https://issues.apache.org/jira/browse/AMBARI-26692): New host components are marked "Restart required" before their first start
 - [AMBARI-26670](https://issues.apache.org/jira/browse/AMBARI-26670): Ambari Web React: saving a config group fails when another service has a config group with the same name
 - [AMBARI-26669](https://issues.apache.org/jira/browse/AMBARI-26669): Saving a non-default config group overwrites a config group of a dependent service
 - [AMBARI-26614](https://issues.apache.org/jira/browse/AMBARI-26614): Config and config-group changes are slow to propagate to agents on large clusters
