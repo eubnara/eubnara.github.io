@@ -105,6 +105,7 @@ I work as a Data Engineer.
 
 ## Apache Impala
 
+- [IMPALA-16024](https://issues.apache.org/jira/browse/IMPALA-16024): DDLs on a database write the cached HMS Database object back to HMS and can revert changes made in Hive
 - [IMPALA-15737](https://issues.apache.org/jira/browse/IMPALA-15737): Cancelled hash join fragments keep running until the probe batch is fully processed
   - https://gerrit.cloudera.org/#/c/25287/
 - [IMPALA-15229](https://issues.apache.org/jira/browse/IMPALA-15229): SHOW TABLE STATS / SHOW PARTITIONS / SHOW FILES issue one NameNode RPC perpartition/file for the display-only EC Policy column
