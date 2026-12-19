@@ -52,6 +52,7 @@ I work as a Data Engineer.
 
 ## Apache Hive
 
+- [HIVE-30366](https://issues.apache.org/jira/browse/HIVE-30366): alter_database does not set the catalog name of the new Database, so the ALTER_DATABASE notification event carries a null catalogName
 - [HIVE-28739](https://issues.apache.org/jira/browse/HIVE-28739): support restricting users to create deferred view
 
 ## Apache Bigtop
