@@ -16,8 +16,8 @@ params:
 
 languages:
   en:
-    languageCode: en-us
-    languageName: English
+    locale: en-us
+    label: English
     contentDir: content/en
     weight: 1
     menu:
@@ -40,8 +40,8 @@ languages:
           url: /tags/
           weight: 5
   ko:
-    languageCode: ko-kr
-    languageName: 한국어
+    locale: ko-kr
+    label: 한국어
     contentDir: content/ko
     weight: 2
     menu:
