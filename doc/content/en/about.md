@@ -62,6 +62,7 @@ I work as a Data Engineer.
 
 ## Apache Ambari
 
+- [AMBARI-26706](https://issues.apache.org/jira/browse/AMBARI-26706): Capacity Scheduler View silently overwrites configuration changed since the page was loaded
 - [AMBARI-26693](https://issues.apache.org/jira/browse/AMBARI-26693): Do not resend unchanged configs to agents
 - [AMBARI-26692](https://issues.apache.org/jira/browse/AMBARI-26692): New host components are marked "Restart required" before their first start
 - [AMBARI-26670](https://issues.apache.org/jira/browse/AMBARI-26670): Ambari Web React: saving a config group fails when another service has a config group with the same name
