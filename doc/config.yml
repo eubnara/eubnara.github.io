@@ -5,8 +5,7 @@ defaultContentLanguage: en
 defaultContentLanguageInSubdir: false
 
 params:
-  author:
-    name: eubnara
+  author: eubnara
   comments: true
   env: production
   social: true
