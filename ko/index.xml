@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>EUB's second brain</title><link>https://eubnara.github.io/ko/</link><description>Recent content on EUB's second brain</description><generator>Hugo -- 0.172.4</generator><language>ko-kr</language><lastBuildDate>Sat, 20 Jun 2026 18:30:00 +0900</lastBuildDate><atom:link href="https://eubnara.github.io/ko/index.xml" rel="self" type="application/rss+xml"/><item><title>KDE Plasma 6.7 업데이트 후 fcitx5 조합키 깨짐 해결</title><link>https://eubnara.github.io/ko/computer-science/fcitx5-kde-plasma-67/</link><pubDate>Sat, 20 Jun 2026 18:30:00 +0900</pubDate><guid>https://eubnara.github.io/ko/computer-science/fcitx5-kde-plasma-67/</guid><description>&lt;h2 id="증상"&gt;증상&lt;/h2&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>EUB's second brain</title><link>https://eubnara.github.io/ko/</link><description>Recent content on EUB's second brain</description><generator>Hugo</generator><language>ko-kr</language><lastBuildDate>Sat, 20 Jun 2026 18:30:00 +0900</lastBuildDate><atom:link href="https://eubnara.github.io/ko/index.xml" rel="self" type="application/rss+xml"/><item><title>KDE Plasma 6.7 업데이트 후 fcitx5 조합키 깨짐 해결</title><link>https://eubnara.github.io/ko/computer-science/fcitx5-kde-plasma-67/</link><pubDate>Sat, 20 Jun 2026 18:30:00 +0900</pubDate><guid>https://eubnara.github.io/ko/computer-science/fcitx5-kde-plasma-67/</guid><description>&lt;h2 id="증상"&gt;증상&lt;/h2&gt;
 &lt;p&gt;KDE Neon에서 &lt;code&gt;pkcon update&lt;/code&gt; 후 Plasma 6.7 (KWin 6.7.0)으로 올라가면서:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;한글 입력 자체는 정상&lt;/li&gt;
@@ -86,7 +86,7 @@ Plasma 위젯은 폴링 없이 충전기 연결/해제 이벤트 발생 시에�
 &lt;/code&gt;&lt;/pre&gt;&lt;ul&gt;
 &lt;li&gt;&lt;code&gt;cargo-proxy&lt;/code&gt;로 repository를 만들었다고 가정, remote URL은 &lt;code&gt;https://index.crates.io&lt;/code&gt;로 설정한다.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img alt="nexus" loading="lazy" src="https://eubnara.github.io/images/computer-science/rust/cargo_repository_proxy/nexus.png"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="nexus" decoding="async" loading="lazy" src="https://eubnara.github.io/images/computer-science/rust/cargo_repository_proxy/nexus.png"&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;code&gt;.cargo/config.toml&lt;/code&gt;에 다음과 같이 내용 추가:&lt;/li&gt;
 &lt;/ul&gt;
@@ -141,19 +141,19 @@ CREATE INDEX PCS_STATS_IDX ON PART_COL_STATS (DB_NAME,TABLE_NAME,COLUMN_NAME,PAR
 &lt;p&gt;Hadoop 생태계에서 krb5.conf의 &amp;ldquo;rdns = false&amp;quot;가 적용되지 않는 경우가 있다. &lt;code&gt;/etc/hosts&lt;/code&gt;를 수정하거나 PTR 레코드를 등록하여 해결할 수 있다.&lt;/p&gt;
 &lt;h1 id="1-hivemetastoreclient"&gt;1. HiveMetaStoreClient&lt;/h1&gt;
 &lt;p&gt;&lt;a href="https://github.com/apache/hive/blob/rel/release-3.1.3/standalone-metastore/src/main/java/org/apache/hadoop/hive/metastore/HiveMetaStoreClient.java#L246"&gt;https://github.com/apache/hive/blob/rel/release-3.1.3/standalone-metastore/src/main/java/org/apache/hadoop/hive/metastore/HiveMetaStoreClient.java#L246&lt;/a&gt;&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-java" data-lang="java"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;if&lt;/span&gt; (uriResolverHook &lt;span style="color:#f92672"&gt;!=&lt;/span&gt; &lt;span style="color:#66d9ef"&gt;null&lt;/span&gt;) {
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; metastoreURIArray.&lt;span style="color:#a6e22e"&gt;addAll&lt;/span&gt;(uriResolverHook.&lt;span style="color:#a6e22e"&gt;resolveURI&lt;/span&gt;(tmpUri));
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;} &lt;span style="color:#66d9ef"&gt;else&lt;/span&gt; {
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; metastoreURIArray.&lt;span style="color:#a6e22e"&gt;add&lt;/span&gt;(&lt;span style="color:#66d9ef"&gt;new&lt;/span&gt; URI(
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; tmpUri.&lt;span style="color:#a6e22e"&gt;getScheme&lt;/span&gt;(),
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; tmpUri.&lt;span style="color:#a6e22e"&gt;getUserInfo&lt;/span&gt;(),
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; HadoopThriftAuthBridge.&lt;span style="color:#a6e22e"&gt;getBridge&lt;/span&gt;().&lt;span style="color:#a6e22e"&gt;getCanonicalHostName&lt;/span&gt;(tmpUri.&lt;span style="color:#a6e22e"&gt;getHost&lt;/span&gt;()),
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; tmpUri.&lt;span style="color:#a6e22e"&gt;getPort&lt;/span&gt;(),
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; tmpUri.&lt;span style="color:#a6e22e"&gt;getPath&lt;/span&gt;(),
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; tmpUri.&lt;span style="color:#a6e22e"&gt;getQuery&lt;/span&gt;(),
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; tmpUri.&lt;span style="color:#a6e22e"&gt;getFragment&lt;/span&gt;()
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; ));
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;}
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"&gt;&lt;code class="language-java" data-lang="java"&gt;&lt;span style="display:flex"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;if&lt;/span&gt; (uriResolverHook &lt;span style="color:#f92672"&gt;!=&lt;/span&gt; &lt;span style="color:#66d9ef"&gt;null&lt;/span&gt;) {
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex"&gt;&lt;span&gt; metastoreURIArray.&lt;span style="color:#a6e22e"&gt;addAll&lt;/span&gt;(uriResolverHook.&lt;span style="color:#a6e22e"&gt;resolveURI&lt;/span&gt;(tmpUri));
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex"&gt;&lt;span&gt;} &lt;span style="color:#66d9ef"&gt;else&lt;/span&gt; {
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex"&gt;&lt;span&gt; metastoreURIArray.&lt;span style="color:#a6e22e"&gt;add&lt;/span&gt;(&lt;span style="color:#66d9ef"&gt;new&lt;/span&gt; URI(
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex"&gt;&lt;span&gt; tmpUri.&lt;span style="color:#a6e22e"&gt;getScheme&lt;/span&gt;(),
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex"&gt;&lt;span&gt; tmpUri.&lt;span style="color:#a6e22e"&gt;getUserInfo&lt;/span&gt;(),
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex"&gt;&lt;span&gt; HadoopThriftAuthBridge.&lt;span style="color:#a6e22e"&gt;getBridge&lt;/span&gt;().&lt;span style="color:#a6e22e"&gt;getCanonicalHostName&lt;/span&gt;(tmpUri.&lt;span style="color:#a6e22e"&gt;getHost&lt;/span&gt;()),
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex"&gt;&lt;span&gt; tmpUri.&lt;span style="color:#a6e22e"&gt;getPort&lt;/span&gt;(),
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex"&gt;&lt;span&gt; tmpUri.&lt;span style="color:#a6e22e"&gt;getPath&lt;/span&gt;(),
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex"&gt;&lt;span&gt; tmpUri.&lt;span style="color:#a6e22e"&gt;getQuery&lt;/span&gt;(),
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex"&gt;&lt;span&gt; tmpUri.&lt;span style="color:#a6e22e"&gt;getFragment&lt;/span&gt;()
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex"&gt;&lt;span&gt; ));
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex"&gt;&lt;span&gt;}
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;&lt;code&gt;metastore.thrift.uris&lt;/code&gt; 또는 &lt;code&gt;hive.metastore.uris&lt;/code&gt;에서 canonical hostname을 확인하는 로직이 있다. 해결된 hostname이 원하는 대로 나오지 않는다면 다음 가지 해결 방법이 있다.&lt;/p&gt;</description></item><item><title>Hadoop 명령어 모음</title><link>https://eubnara.github.io/ko/computer-science/hadoop/commands/</link><pubDate>Sun, 05 Feb 2023 17:02:26 +0900</pubDate><guid>https://eubnara.github.io/ko/computer-science/hadoop/commands/</guid><description>&lt;h1 id="hdfs"&gt;HDFS&lt;/h1&gt;
 &lt;h2 id="재시작-없이-설정-변경-reconfigure"&gt;재시작 없이 설정 변경 (reconfigure)&lt;/h2&gt;
 &lt;p&gt;&lt;a href="https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-hdfs/HDFSCommands.html"&gt;https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-hdfs/HDFSCommands.html&lt;/a&gt;&lt;/p&gt;
@@ -252,6 +252,7 @@ ipc.8020.backoff.enable
 &lt;/ul&gt;
 &lt;h2 id="apache-ambari"&gt;Apache Ambari&lt;/h2&gt;
 &lt;ul&gt;
+&lt;li&gt;&lt;a href="https://issues.apache.org/jira/browse/AMBARI-26706"&gt;AMBARI-26706&lt;/a&gt;: Capacity Scheduler View silently overwrites configuration changed since the page was loaded&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://issues.apache.org/jira/browse/AMBARI-26693"&gt;AMBARI-26693&lt;/a&gt;: Do not resend unchanged configs to agents&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://issues.apache.org/jira/browse/AMBARI-26692"&gt;AMBARI-26692&lt;/a&gt;: New host components are marked &amp;ldquo;Restart required&amp;rdquo; before their first start&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://issues.apache.org/jira/browse/AMBARI-26670"&gt;AMBARI-26670&lt;/a&gt;: Ambari Web React: saving a config group fails when another service has a config group with the same name&lt;/li&gt;

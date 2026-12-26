@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>컴퓨터 과학 on EUB's second brain</title><link>https://eubnara.github.io/ko/computer-science/</link><description>Recent content in 컴퓨터 과학 on EUB's second brain</description><generator>Hugo -- 0.172.4</generator><language>ko-kr</language><lastBuildDate>Sat, 20 Jun 2026 18:30:00 +0900</lastBuildDate><atom:link href="https://eubnara.github.io/ko/computer-science/index.xml" rel="self" type="application/rss+xml"/><item><title>KDE Plasma 6.7 업데이트 후 fcitx5 조합키 깨짐 해결</title><link>https://eubnara.github.io/ko/computer-science/fcitx5-kde-plasma-67/</link><pubDate>Sat, 20 Jun 2026 18:30:00 +0900</pubDate><guid>https://eubnara.github.io/ko/computer-science/fcitx5-kde-plasma-67/</guid><description>&lt;h2 id="증상"&gt;증상&lt;/h2&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>컴퓨터 과학 on EUB's second brain</title><link>https://eubnara.github.io/ko/computer-science/</link><description>Recent content in 컴퓨터 과학 on EUB's second brain</description><generator>Hugo</generator><language>ko-kr</language><lastBuildDate>Sat, 20 Jun 2026 18:30:00 +0900</lastBuildDate><atom:link href="https://eubnara.github.io/ko/computer-science/index.xml" rel="self" type="application/rss+xml"/><item><title>KDE Plasma 6.7 업데이트 후 fcitx5 조합키 깨짐 해결</title><link>https://eubnara.github.io/ko/computer-science/fcitx5-kde-plasma-67/</link><pubDate>Sat, 20 Jun 2026 18:30:00 +0900</pubDate><guid>https://eubnara.github.io/ko/computer-science/fcitx5-kde-plasma-67/</guid><description>&lt;h2 id="증상"&gt;증상&lt;/h2&gt;
 &lt;p&gt;KDE Neon에서 &lt;code&gt;pkcon update&lt;/code&gt; 후 Plasma 6.7 (KWin 6.7.0)으로 올라가면서:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;한글 입력 자체는 정상&lt;/li&gt;
@@ -79,7 +79,7 @@
 &lt;/code&gt;&lt;/pre&gt;&lt;ul&gt;
 &lt;li&gt;&lt;code&gt;cargo-proxy&lt;/code&gt;로 repository를 만들었다고 가정, remote URL은 &lt;code&gt;https://index.crates.io&lt;/code&gt;로 설정한다.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img alt="nexus" loading="lazy" src="https://eubnara.github.io/images/computer-science/rust/cargo_repository_proxy/nexus.png"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="nexus" decoding="async" loading="lazy" src="https://eubnara.github.io/images/computer-science/rust/cargo_repository_proxy/nexus.png"&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;code&gt;.cargo/config.toml&lt;/code&gt;에 다음과 같이 내용 추가:&lt;/li&gt;
 &lt;/ul&gt;
